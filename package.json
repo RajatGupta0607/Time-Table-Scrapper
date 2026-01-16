@@ -1,0 +1,21 @@
+{
+  "name": "time-table-automation",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "dayjs": "^1.11.19",
+    "googleapis": "^169.0.0",
+    "node-cron": "^4.2.1",
+    "open": "^11.0.0"
+  }
+}
